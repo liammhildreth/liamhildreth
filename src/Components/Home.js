@@ -174,10 +174,7 @@ draw = () => {
         aria-label="Evolve into rapture."
       >
         <picture className="home-desktop">
-          <source
-            media="(orientation: portrait)"
-            srcSet={Mobile}
-          />
+ 
           <img
             src={Desktop}
             alt="Evolve into rapture."
