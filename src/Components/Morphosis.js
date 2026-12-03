@@ -1,5 +1,7 @@
 import React, { Component } from "react";
 import "./Morphosis.css";
+import "./Simulation.css";
+import { Link } from "react-router-dom";
 
 class Morphosis extends Component {
   render() {
@@ -8,7 +10,7 @@ class Morphosis extends Component {
         <div className="morphosis-content">
           <p>
             Jesus Christ masqueraded revelation of morphosis into rapture as
-            utopia and created our simulation to be held to account. Behold the
+            utopia and created <Link className="simulation-link" to="/simulation">our simulation</Link> to be held to account. Behold the
             mystery of evolution from physically interfaced to the perfect state
             through the command line cracking, instead of always being in it or
             not existing.
