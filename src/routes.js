@@ -1,5 +1,5 @@
 import React from "react";
-import { Router, Switch, Route } from "react-router-dom";
+import { HashRouter, Switch, Route } from "react-router-dom";
 import Home from "./Components/Home"; 
 import Morphosis from "./Components/Morphosis"; 
 import history from "./history";
@@ -7,12 +7,12 @@ import history from "./history";
 
 function App() {
   return (
-    <Router history={history}>
+    <HashRouter history={history}>
       <Switch>
         <Route exact path="/" component={Home} />
         <Route path="/morphosis" component={Morphosis} />
       </Switch>
-    </Router>
+    </HashRouter>
   );
 }
 
