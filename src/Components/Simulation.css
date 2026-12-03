@@ -45,3 +45,28 @@
 .simulation-page footer {
   margin-top: 40px;
 }
+
+/* Preserve the original wordplay and inline formatting. */
+.simulation-source p,
+.simulation-source li {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.simulation-source h2 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  font-size: inherit;
+  font-weight: 400;
+}
+.simulation-source h2:first-child {
+  margin-top: 0;
+}
+.simulation-source-space {
+  height: 1em;
+}
+.simulation-source-list {
+  list-style-type: "-  ";
+}
+.simulation-source a {
+  color: #1155cc;
+}
