@@ -1,4 +1,8 @@
-.home-text {
+.home-text,
+.home-text:hover,
+.home-text:visited,
+.home-text:active {
+  display: block; /* Required so width: 100% works on an <a> tag */
   width: 100%;
   text-align: center;
   margin: 0;
@@ -8,4 +12,5 @@
   font-size: clamp(32px, 8.2vw, 160px);
   line-height: 1.1;
   font-family: 'Cormorant Garamond', serif;
+
 }
