@@ -1,19 +1,19 @@
-import React, { Component } from "react";
-import { Router, Switch, Route, Redirect} from "react-router-dom";
+import React from "react";
+import { Router, Switch, Route } from "react-router-dom";
+import Home from "./Components/Home"; 
+import Morphosis from "./Components/Morphosis"; 
+import history from "./history";
 
-import history from './history';
-import Home from './Components/Home/Home'
 
-
-
-export default class Routes extends Component {
-    render() {
-        return (
-            <Router history={history}>
-                <Switch>
-                    <Route exact path='/' component ={Home}/>
-                </Switch>
-            </Router>
-        )
-    }
+function App() {
+  return (
+    <Router history={history}>
+      <Switch>
+        <Route exact path="/" component={Home} />
+        <Route path="/morphosis" component={Morphosis} />
+      </Switch>
+    </Router>
+  );
 }
+
+export default App;
