@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 class Morphosis extends Component {
   render() {
     return (
-      <div className="d-flex justify-content-center align-items-center min-vh-100 w-100">
+      <div className="morphosis-page">
         <div className="morphosis-content">
           <div className="simulation-source-space" aria-hidden="true" />
           <p>
