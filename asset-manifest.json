@@ -1,24 +1,27 @@
 {
   "files": {
-    "main.css": "/static/css/main.03934b50.chunk.css",
-    "main.js": "/static/js/main.c83114b5.chunk.js",
-    "main.js.map": "/static/js/main.c83114b5.chunk.js.map",
+    "main.css": "/static/css/main.fe274cd3.chunk.css",
+    "main.js": "/static/js/main.015542a1.chunk.js",
+    "main.js.map": "/static/js/main.015542a1.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.67b2db47.js",
     "runtime-main.js.map": "/static/js/runtime-main.67b2db47.js.map",
-    "static/js/2.1141ba57.chunk.js": "/static/js/2.1141ba57.chunk.js",
-    "static/js/2.1141ba57.chunk.js.map": "/static/js/2.1141ba57.chunk.js.map",
+    "static/css/2.89f64115.chunk.css": "/static/css/2.89f64115.chunk.css",
+    "static/js/2.c3148214.chunk.js": "/static/js/2.c3148214.chunk.js",
+    "static/js/2.c3148214.chunk.js.map": "/static/js/2.c3148214.chunk.js.map",
     "static/js/3.0963a755.chunk.js": "/static/js/3.0963a755.chunk.js",
     "static/js/3.0963a755.chunk.js.map": "/static/js/3.0963a755.chunk.js.map",
     "index.html": "/index.html",
-    "static/css/main.03934b50.chunk.css.map": "/static/css/main.03934b50.chunk.css.map",
-    "static/js/2.1141ba57.chunk.js.LICENSE.txt": "/static/js/2.1141ba57.chunk.js.LICENSE.txt",
-    "static/media/Desktop.9fb8dd56.png": "/static/media/Desktop.9fb8dd56.png",
-    "static/media/Mobile.a409971d.png": "/static/media/Mobile.a409971d.png"
+    "static/css/2.89f64115.chunk.css.map": "/static/css/2.89f64115.chunk.css.map",
+    "static/css/main.fe274cd3.chunk.css.map": "/static/css/main.fe274cd3.chunk.css.map",
+    "static/js/2.c3148214.chunk.js.LICENSE.txt": "/static/js/2.c3148214.chunk.js.LICENSE.txt",
+    "static/media/Home.css": "/static/media/Desktop.9fb8dd56.png",
+    "static/media/400.css": "/static/media/cormorant-garamond-vietnamese-400-normal.c3fc36bf.woff2"
   },
   "entrypoints": [
     "static/js/runtime-main.67b2db47.js",
-    "static/js/2.1141ba57.chunk.js",
-    "static/css/main.03934b50.chunk.css",
-    "static/js/main.c83114b5.chunk.js"
+    "static/css/2.89f64115.chunk.css",
+    "static/js/2.c3148214.chunk.js",
+    "static/css/main.fe274cd3.chunk.css",
+    "static/js/main.015542a1.chunk.js"
   ]
 }
