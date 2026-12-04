@@ -1,6 +1,5 @@
 import React, { Component } from "react";
 import { withRouter } from "react-router-dom";
-import "@fontsource/cormorant-garamond/400.css";
 import "./Home.css";
 
 class Home extends Component {
@@ -16,9 +15,7 @@ class Home extends Component {
         onClick={this.handleClick}
         aria-label="Evolve into rapture."
       >
-        <span className="home-title">
-          Evolve into rapture<span className="home-period">.</span>
-        </span>
+
       </button>
     );
   }
