@@ -1,40 +1,40 @@
 .home-link {
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
   width: 100%;
   height: 100vh;
   height: 100dvh;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
   overflow: hidden;
-}
-
-.home-desktop,
-.home-image {
-  display: block;
-  width: 100%;
-  height: 100%;
-      pointer-events: none;
-
-}
-
-.home-image {
-  object-fit: cover;
-  object-position: center;
+  appearance: none;
+  background: #ffcf35 url("../Desktop.png") center / cover no-repeat;
   cursor: pointer;
-  pointer-events: none;
+  color: #000;
 }
 
-.home-mobile {
-  display: none;
+.home-title {
+  position: relative;
+  display: inline-block;
+  margin: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(24px, 6vw, 180px);
+  font-weight: 400;
+  line-height: 1;
+  white-space: nowrap;
 }
 
-@media (max-aspect-ratio: 4/3) {
-  .home-desktop {
-    display: none;
-  }
+.home-period {
+  position: absolute;
+  left: 100%;
+  top: 0;
+}
 
-  .home-mobile {
-    display: block;
-    width: 100%;
-    height: 100%;
-    cursor: pointer;
-  }
+.home-link:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: -5px;
 }
