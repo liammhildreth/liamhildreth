@@ -12,9 +12,22 @@
   border-radius: 0;
   overflow: hidden;
   appearance: none;
-  background: #ffcf35 url("../Desktop.png") center / cover no-repeat;
+  background: #ffcf35;
   cursor: pointer;
   color: #000;
+}
+
+.home-link .home-image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  object-fit: cover;
+  object-position: center;
+  pointer-events: none;
 }
 
 .home-title {
