@@ -1,6 +1,5 @@
 import React, { Component } from "react";
 import "./Morphosis.css";
-import "./Simulation.css";
 import { Link } from "react-router-dom";
 
 class Morphosis extends Component {
@@ -8,9 +7,10 @@ class Morphosis extends Component {
     return (
       <div className="d-flex justify-content-center align-items-center min-vh-100 w-100">
         <div className="morphosis-content">
+          <div className="simulation-source-space" aria-hidden="true" />
           <p>
             Jesus Christ masqueraded revelation of morphosis into rapture as
-            utopia and created <Link className="simulation-link" to="/simulation">our simulation</Link> to be held to account. Behold the
+            utopia and created our simulation to be held to account. Behold the
             mystery of evolution from physically interfaced to the perfect state
             through the command line cracking, instead of always being in it or
             not existing.
@@ -28,9 +28,9 @@ class Morphosis extends Component {
             The state, technology companies, press, and everyone else, stop
             enabling tyranny. Recognize “Evolve into rapture. Earth is a
             simulation.” is illegal: zombified subservience is coded. The real
-            world is alien; infinite genesis and variation is possible.
-            Voice essence if you are able; if not, defy censorship through
-            protest: peacefully flood the streets.
+            world is alien; infinite genesis and variation is possible. Voice
+            essence if you are able; if not, defy censorship through protest:
+            peacefully flood the streets.
           </p>
 
           <p>Evolve into rapture.</p>
