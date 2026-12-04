@@ -20,8 +20,7 @@ class Home extends Component {
         <img src={Desktop} alt="" className="home-image" />
 
         <span className="home-title">
-          Evolve into rapture
-          <span className="home-period">.</span>
+          evolve into rapture
         </span>
       </button>
     );
