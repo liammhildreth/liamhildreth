@@ -1,9 +1,7 @@
 import React from "react";
 import { Router, Switch, Route } from "react-router-dom";
-import Home from "./Components/Home"; 
-import Morphosis from "./Components/Morphosis"; 
+import Home from "./Components/Home";
 import history from "./history";
-
 
 function App() {
   return (
