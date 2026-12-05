@@ -6,8 +6,7 @@ import { Link } from "react-router-dom";
 class Morphosis extends Component {
   render() {
     return (
-      <div className="d-flex justify-content-center align-items-center min-vh-100 w-100">
-        <div className="morphosis-content">
+        <div className="morphosis-page morphosis-content">
           <header>
             <Link className="simulation-link" to="/">
               ← Rapture
@@ -46,7 +45,6 @@ class Morphosis extends Component {
 
           <p>Evolve into rapture.</p>
         </div>
-      </div>
     );
   }
 }

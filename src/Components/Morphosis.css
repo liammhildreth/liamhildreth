@@ -1,26 +1,29 @@
 .morphosis-page {
   display: flex;
+  flex-direction: column;
   justify-content: center;
-  align-items: center;
-  width: 100%;
+  align-items: stretch;
   min-height: 100vh;
   min-height: 100dvh;
+  width: 100%;
   box-sizing: border-box;
+  text-align: left;
 }
 
 .morphosis-content {
   width: 100%;
-  max-width: 886px;
+  max-width: 810px;
   box-sizing: border-box;
+  margin: 0 auto;
   padding: 60px 24px;
   font-family: "Cormorant Garamond", serif;
-  font-size: 22px;
+  font-size: 20px;
   line-height: 1.6;
   text-align: left;
 }
 
 .morphosis-content p {
-  margin: 0 0 1.25rem;
+  margin-bottom: 1.25rem;
 }
 
 .morphosis-content p:last-child {
