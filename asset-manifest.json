@@ -1,8 +1,8 @@
 {
   "files": {
-    "main.css": "/static/css/main.d435d268.chunk.css",
-    "main.js": "/static/js/main.52e89a8c.chunk.js",
-    "main.js.map": "/static/js/main.52e89a8c.chunk.js.map",
+    "main.css": "/static/css/main.5a46084c.chunk.css",
+    "main.js": "/static/js/main.0383d9ea.chunk.js",
+    "main.js.map": "/static/js/main.0383d9ea.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.93546182.js",
     "runtime-main.js.map": "/static/js/runtime-main.93546182.js.map",
     "static/js/2.4e526fae.chunk.js": "/static/js/2.4e526fae.chunk.js",
@@ -10,14 +10,14 @@
     "static/js/3.a231dba0.chunk.js": "/static/js/3.a231dba0.chunk.js",
     "static/js/3.a231dba0.chunk.js.map": "/static/js/3.a231dba0.chunk.js.map",
     "index.html": "/index.html",
-    "static/css/main.d435d268.chunk.css.map": "/static/css/main.d435d268.chunk.css.map",
+    "static/css/main.5a46084c.chunk.css.map": "/static/css/main.5a46084c.chunk.css.map",
     "static/js/2.4e526fae.chunk.js.LICENSE.txt": "/static/js/2.4e526fae.chunk.js.LICENSE.txt",
     "static/media/Desktop.9fb8dd56.png": "/static/media/Desktop.9fb8dd56.png"
   },
   "entrypoints": [
     "static/js/runtime-main.93546182.js",
     "static/js/2.4e526fae.chunk.js",
-    "static/css/main.d435d268.chunk.css",
-    "static/js/main.52e89a8c.chunk.js"
+    "static/css/main.5a46084c.chunk.css",
+    "static/js/main.0383d9ea.chunk.js"
   ]
 }
