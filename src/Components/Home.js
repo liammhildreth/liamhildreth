@@ -6,16 +6,11 @@ import Desktop from "../Desktop.png";
 
 
 class Home extends Component {
-  handleClick = () => {
-    this.props.history.push("/morphosis");
-  };
-
   render() {
     return (
       <button
         type="button"
         className="home-link"
-        onClick={this.handleClick}
         aria-label="Evolve into rapture."
       >
         <img src={Desktop} alt="" className="home-image" />

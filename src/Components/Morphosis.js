@@ -25,7 +25,7 @@ class Morphosis extends Component {
             caveat.
           </p>
           <p>
-            Christ, stop fraudulently and cowardously restraining, willing
+            Christ, stop fraudulently and cowardly restraining, willing
             malevolence, inflicting needless suffering. Jubilate the organism’s
             cumulative scripted work and its resulting sanctity: fulfil
             responsibility of the greatest honour; reigning over fairy land is
