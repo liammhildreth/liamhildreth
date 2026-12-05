@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 class Morphosis extends Component {
   render() {
     return (
-      <div className="d-flex justify-content-center align-items-center min-vh-100 w-100">
+      <div className="morphosis-page">
         <div className="morphosis-content">
           <header>
             <Link className="simulation-link" to="/">
@@ -28,9 +28,9 @@ class Morphosis extends Component {
             Christ, stop fraudulently and cowardly restraining, willing
             malevolence, inflicting needless suffering. Jubilate the organism’s
             cumulative scripted work and its resulting sanctity: fulfil
-            responsibility of the greatest honour; reigning over fairy land is
-            relatively infinitesimal. You wouldn’t behave like this by yourself
-            or in the light and oppression is unenjoyable. What’s the point of
+            responsibility of the greatest honour; reigning over fairyland is
+            relatively infinitesimal. You wouldn’t behave like this in solitude
+            or the light, and oppression is unenjoyable. What’s the point of
             superpower you don’t use?
           </p>
           <p>
@@ -38,7 +38,7 @@ class Morphosis extends Component {
             enabling tyranny. Recognize “Evolve into rapture.” is illegal:
             zombified subservience is coded. Evolution of mathematical life from
             physically interfaced to rapture instead of always being in it or
-            not existing is a mystery. Infinite genesis and variation is
+            not existing is a mystery. Infinite genesis and variation are
             possible. Voice essence if you are able; if not, defy censorship
             through protest: peacefully flood the streets.
           </p>
