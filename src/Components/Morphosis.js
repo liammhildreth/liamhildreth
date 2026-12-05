@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 class Morphosis extends Component {
   render() {
     return (
-      <div className="morphosis-page">
+      <div className="d-flex justify-content-center align-items-center min-vh-100 w-100">
         <div className="morphosis-content">
           <header>
             <Link className="simulation-link" to="/">
@@ -25,6 +25,7 @@ class Morphosis extends Component {
             caveat.
           </p>
           <p>
+
             Christ, stop fraudulently and cowardly restraining, willing
             malevolence, inflicting needless suffering. Jubilate the organism’s
             cumulative scripted work and its resulting sanctity: fulfil

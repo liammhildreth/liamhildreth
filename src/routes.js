@@ -1,9 +1,9 @@
 import React from "react";
 import { Router, Switch, Route } from "react-router-dom";
 import Home from "./Components/Home";
+import history from "./history";
 import Simulation from "./Components/Simulation";
 import Morphosis from "./Components/Morphosis";
-import history from "./history";
 
 function App() {
   return (
