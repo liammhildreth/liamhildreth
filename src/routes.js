@@ -10,7 +10,6 @@ function App() {
     <Router history={history}>
       <Switch>
         <Route exact path="/" component={Home} />
-        <Route path="/morphosis" component={Morphosis} />
       </Switch>
     </Router>
   );
