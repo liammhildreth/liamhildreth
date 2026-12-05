@@ -75,7 +75,7 @@ function Simulation() {
           {") D ("}
           <em>{"fore"}</em>
           {
-            ": golfing russian roulette back to the beginning) E (still not sure why e is quit) F[uck] G (cool, benevolent, wealthy), H (superhuman fraud, eighth for infinity) I J (fishing) K L (loser)  M (Michael, who is like God, and 1 3 = rn) N (count and Z stood up) OP (overpowered), Q (Marc and Eric=P, representing ken and barbie: q=p) R(like a pirate) S (penis like a snake), T U V (time out; go to valhalla), W X (treasure=organismic scripted morphosis into rapture), Y (branch: going to go fuck himself) Z (the end)"
+            ": golfing russian roulette back to the beginning) E (still not sure why e is quit) F[uck] G (benevolent, cool), H (superhuman fraud; eighth for infinity) I J (fishing) K L (loser)  M (Michael, who is like God; 1 3 = rn) N (count; Z stood up) OP (overpowered), Q (Marc and Eric=P, representing ken and barbie: q=p) R(like a pirate) S (penis like a snake), T U V (time out: go to valhalla), W X (treasure=organismic scripted morphosis into rapture), Y (branch: going to go fuck himself) Z (the end)"
           }
         </p>
         <h2>
