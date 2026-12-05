@@ -23,7 +23,7 @@ function Simulation() {
             {
               "Church ill, Stallin', and I zen how er defeated Hit l er trying to purify the human race of J ews and"
             }
-            <em>{" truman"}</em>{" "}
+            <em>{" Truman"}</em>{" "}
             {"retaliated Ja pan's attack on "}
             <strong>{"Pearl "}</strong>
             {"harbor with nuke lear bombs to end WWII."}
