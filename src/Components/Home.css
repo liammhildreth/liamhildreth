@@ -13,13 +13,9 @@
   border: 0;
   border-radius: 0;
   appearance: none;
-<<<<<<< HEAD
   overflow: hidden;
   isolation: isolate;
   background: #ffffff;
-=======
-  background: #ffcf35;
->>>>>>> 4e5242d40ab2716f4a8a0972174f6cc091dc2669
   cursor: pointer;
 }
 
@@ -29,7 +25,6 @@
   display: block;
   width: 100%;
   height: 100%;
-<<<<<<< HEAD
   object-fit: cover;
   object-position: center;
   pointer-events: none;
@@ -37,20 +32,10 @@
 }
 
 .home-link .home-title {
-=======
-  max-width: none;
-  max-height: none;
-  object-fit: cover;
-  object-position: center;
-  pointer-events: none;
-}
-
-.home-title {
->>>>>>> 4e5242d40ab2716f4a8a0972174f6cc091dc2669
   position: relative;
   display: inline-block;
   z-index: 1;
-transform: translateY(-0.09144em);
+  transform: translateY(-0.09144em);
   margin: 0;
   padding: 0;
 
@@ -68,6 +53,7 @@ transform: translateY(-0.09144em);
   top: 0;
   line-height: inherit;
 }
+
 .home-link:focus-visible {
   outline: 2px solid black;
   outline-offset: -4px;
