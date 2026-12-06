@@ -35,7 +35,7 @@ class Morphosis extends Component {
           </p>
           <p>
             The state, technology companies, press, and everyone else, stop
-            enabling tyranny. Recognize “Evolve into rapture. Earth is a simulation.” is illegal:
+            enabling tyranny. “Evolve into rapture. Earth is a simulation.” is illegal:
             zombified subservience is coded. Evolution of mathematical life from
             physically interfaced to rapture instead of always being in it or
             not existing is a mystery. Infinite genesis and variation are
