@@ -26,7 +26,7 @@ class Morphosis extends Component {
           possible. Omnipotence being wielded, however, casts caveat.
         </p>
         <p>
-          Christ, stop fraudulently and cowardly restraining, willing
+          Christ, stop fraudulent and cowardous restraint, willing
           malevolence, inflicting needless suffering. Jubilate the organism’s
           cumulative scripted work and its resulting sanctity: fulfil
           responsibility of the greatest honour; reigning over fairyland is
