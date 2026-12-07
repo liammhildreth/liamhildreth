@@ -15,15 +15,15 @@ class Morphosis extends Component {
         <div className="simulation-source-space" aria-hidden="true" />
 
         <p>
-          Jesus Christ discovered morphosis of mathematical life from physically interfaced to rapture
-          through the command line cracking, masqueraded revelation as utopia, and created{" "}
+          Morphosis of mathematical life from physically interfaced to rapture
+          was revealed through the command line cracking. Jesus Christ
+          masqueraded discovery as utopia and created{" "}
           <Link className="simulation-link" to="/simulation">
             Earth
           </Link>{" "}
           to be held to account. Evolution instead of always being in the
-          perfect state or not existing is a mystery; infinite separate variable
-          life forms are possible. Omnipotence being wielded, however, casts
-          caveat.
+          perfect state or not existing is a mystery; infinite life forms are
+          possible. Omnipotence being wielded, however, casts caveat.
         </p>
         <p>
           Christ, stop fraudulently and cowardly restraining, willing
