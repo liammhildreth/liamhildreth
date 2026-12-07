@@ -15,8 +15,8 @@ class Morphosis extends Component {
         <div className="simulation-source-space" aria-hidden="true" />
 
         <p>
-          Jesus Christ discovered morphosis of mathematical life from physically interfaced into rapture
-          through the command line cracking, masqueraded revelation as utopia and created{" "}
+          Jesus Christ discovered morphosis of mathematical life from physically interfaced to rapture
+          through the command line cracking, masqueraded revelation as utopia, and created{" "}
           <Link className="simulation-link" to="/simulation">
             Earth
           </Link>{" "}
