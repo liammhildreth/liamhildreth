@@ -26,9 +26,9 @@ class Morphosis extends Component {
           possible. Omnipotence being wielded, however, casts caveat.
         </p>
         <p>
-          Christ, stop fraudulent and cowardous restraint, willing malevolence,
+          Christ, stop fraudulent and cowardly restraint, willing malevolence,
           inflicting needless suffering. Jubilate the organism’s cumulative
-          scripted work and its resulting sanctity: fulfil responsibility of the
+          scripted work and resulting sanctity: fulfil responsibility of the
           greatest honour; reigning over fairyland is relatively infinitesimal.
           You wouldn’t behave like this in solitude or the light, and oppression
           is unenjoyable. What’s the point of superpower you don’t use?
