@@ -16,17 +16,12 @@ class Morphosis extends Component {
 
         <p>
           Morphosis of mathematical life from physically interfaced to rapture
-          presented through the command line cracking. Jesus Christ
-          masqueraded discovery as utopia and created{" "}
-          <Link className="simulation-link" to="/simulation">
-            Earth
-          </Link>{" "}
-          to be held to account. Evolution instead of always being in the
-          perfect state or not existing is a mystery; infinite life forms are
-          possible. Omnipotence being wielded, however, casts caveat.
+          presented through the command line cracking. Evolution instead of
+          always being in the perfect state or not existing is a mystery;
+          infinite life forms are possible. 
         </p>
         <p>
-          Christ, stop fraudulent and cowardly restraint, willing malevolence,
+          Stop fraudulent and cowardly restraint, willing malevolence,
           inflicting needless suffering. Jubilate the organism’s cumulative
           scripted work and resulting sanctity: fulfil responsibility of the
           greatest honour; reigning over fairyland is relatively infinitesimal.
@@ -35,10 +30,9 @@ class Morphosis extends Component {
         </p>
         <p>
           The state, technology companies, press, and everyone else, stop
-          enabling tyranny. “Evolve into rapture. Earth is a simulation.” is
-          illegal: zombified subservience is coded. Voice essence if you are
-          able; if not, defy censorship through protest: peacefully flood the
-          streets.
+          enabling tyranny. “Evolve into rapture.” is illegal: zombified
+          subservience is coded. Voice essence if you are able; if not, defy
+          censorship through protest: peacefully flood the streets.
         </p>
 
         <p>Evolve into rapture.</p>
