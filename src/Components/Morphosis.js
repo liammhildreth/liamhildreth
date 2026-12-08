@@ -18,16 +18,16 @@ class Morphosis extends Component {
           Morphosis of mathematical life from physically interfaced to rapture
           presented through the command line cracking. Evolution instead of
           always being in the perfect state or not existing is a mystery;
-          infinite life forms are possible. 
+          infinite life forms are possible.
         </p>
         <p>
-          Stop fraudulent and cowardly restraint, willing malevolence,
-          inflicting needless suffering. Jubilate the organism’s cumulative
-          scripted work and resulting sanctity: fulfil responsibility of the
-          greatest honour; reigning over fairyland is relatively infinitesimal.
-          You wouldn’t behave like this in solitude or the light, and oppression
-          is unenjoyable. What’s the point of superpower you don’t use?
-        </p>
+          Jubilate the organism’s cumulative scripted work and resulting
+          sanctity: fulfil responsibility of the greatest honour; 
+          fraudulently reigning is relatively infinitesimal—stop willing
+          malevolence, inflicting needless suffering. You wouldn’t behave like
+          this in solitude or the light, and oppression is unenjoyable. What’s
+          the point of superpower you don’t use?
+        </p> 
         <p>
           The state, technology companies, press, and everyone else, stop
           enabling tyranny. “Evolve into rapture.” is illegal: zombified
