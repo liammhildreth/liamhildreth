@@ -16,7 +16,7 @@ class Morphosis extends Component {
 
         <p>
           Morphosis of mathematical life from physically interfaced to rapture
-          was revealed through the command line cracking. Jesus Christ
+          presented through the command line cracking. Jesus Christ
           masqueraded discovery as utopia and created{" "}
           <Link className="simulation-link" to="/simulation">
             Earth
