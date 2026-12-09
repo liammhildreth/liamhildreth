@@ -30,3 +30,17 @@
 .morphosis-content p:last-child {
   margin-bottom: 0;
 }
+
+.morphosis-content .earth-link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.morphosis-content .earth-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+.earth-source-space {
+  height: 1em;
+}

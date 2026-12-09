@@ -1,6 +1,5 @@
 import React, { Component } from "react";
 import "./Morphosis.css";
-import "./Earth.css";
 import { Link } from "react-router-dom";
 
 class Morphosis extends Component {
