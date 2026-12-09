@@ -1,0 +1,72 @@
+.earth-page {
+  margin: 0 auto;
+  padding-top: clamp(36px, 7vw, 84px);
+  padding-bottom: clamp(36px, 7vw, 84px);
+}
+.earth-page h1 {
+  font-size: clamp(38px, 6vw, 56px);
+  line-height: 1.15;
+  margin: 24px 0 16px;
+  font-weight: 500;
+}
+.earth-page h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+.earth-page section {
+  margin-top: 32px;
+}
+.earth-page .earth-intro {
+  color: #555;
+}
+.earth-page ul {
+  padding-left: 1.3em;
+  margin-bottom: 1.25rem;
+}
+.earth-page li {
+  margin-bottom: 0.4rem;
+}
+.earth-page .earth-lines {
+  list-style: none;
+  padding-left: 0;
+}
+.earth-page a,
+.morphosis-content .earth-link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+.earth-page a:focus-visible,
+.morphosis-content .earth-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+.earth-page footer {
+  margin-top: 40px;
+}
+
+/* Preserve the original wordplay and inline formatting. */
+.earth-source p,
+.earth-source li {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.earth-source h2 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  font-size: inherit;
+  font-weight: 400;
+}
+.earth-source h2:first-child {
+  margin-top: 0;
+}
+.earth-source-space {
+  height: 1em;
+}
+.earth-source-list {
+  list-style-type: "-  ";
+}
+.earth-source a {
+  color: #1155cc;
+}
