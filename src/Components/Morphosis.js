@@ -17,10 +17,7 @@ class Morphosis extends Component {
           Morphosis of mathematical life from physically interfaced to rapture
           presented through the command line cracking. Evolution instead of
           always being in the perfect state or not existing is a mystery;
-          infinite life forms are possible.{" "}
-          <Link className="earth-link" to="/earth">
-            Omnipotence being weilded casts caveat on reality.
-          </Link>
+          infinite life forms are possible.
         </p>
         <p>
           Christ, stop restraining, willing malevolence, inflicting needless suffering.
