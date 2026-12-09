@@ -42,8 +42,8 @@ function earth() {
 
         <p>
           Alternatively, Eric Schmidt took command of CIA/Google's revelation,
-          manipulating everything, elaborately fibbing; Jesus is the holy spirit
-          in the christian sense and the holy spirit is the discoverer: Eric
+          manipulating everything, elaborately fibbing; Jesus is God
+          and the holy spirit is the discoverer: Eric
           made a monster of himself upon the paradigm shattering. Either way, I
           couldn't pity myself enough to disgrace life's work.
         </p>
