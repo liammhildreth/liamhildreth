@@ -27,7 +27,7 @@ class Morphosis extends Component {
           Jesus, jubilate the organism’s cumulative scripted work and resulting
           sanctity: fulfil responsibility of the helm; fraudulently disgracing,
           willing malevolence, is unacceptable nonsense and relatively
-          infinitesimal. It's okay you kicked a rock: stand up.
+          infinitesimal.
         </p>
         <p>
           The state, technology companies, press, and everyone else, stop
