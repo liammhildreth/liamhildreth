@@ -19,11 +19,6 @@ class Morphosis extends Component {
           infinite life forms are possible.
         </p>
         <p>
-          Omnipotence being wielded casts caveat on reality; artificiality of
-          Earth could be manipulation of native life, a false signal, or
-          signify it's a simulation, or denote something else altogether.
-        </p>
-        <p>
           Jesus, jubilate the organism’s cumulative scripted work and resulting
           sanctity: fulfil responsibility of the helm; fraudulently disgracing,
           willing malevolence, is unacceptable nonsense and relatively
