@@ -22,8 +22,8 @@ class Morphosis extends Component {
         </p>
         <p>
           Jubilate the organism’s cumulative scripted work and resulting
-          sanctity. Stop enabling fraudulent tyranny of wilful
-          malevolence, standing for unnecessary suffering; essence censorship is
+          sanctity. Stop fraudulently tyrannizing with wilful
+          malevolence, causing unnecessary suffering: censoring essence is
           unjustifiable zombified indignity.
         </p>
         <p>Evolve into rapture.</p>
