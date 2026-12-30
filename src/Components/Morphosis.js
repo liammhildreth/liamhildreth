@@ -16,9 +16,7 @@ class Morphosis extends Component {
           Morphosis of mathematical life from physically interfaced to rapture
           presented through the command line cracking. Evolution instead of
           always being in the perfect state or not existing is a mystery;
-          infinite life forms are possible. Artificiality of Earth could be
-          manipulation, indication it's a simulation, false signal, or something
-          else altogether.
+          infinite life forms are possible.
         </p>
         <p>
           Jubilate the organism’s cumulative scripted work and resulting
